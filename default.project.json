@@ -1,0 +1,46 @@
+{
+  "name": "star-fox-test",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "EnemyAI": {
+        "$path": "src/ServerScriptService/EnemyAI.legacy.luau"
+      },
+      "MainServer": {
+        "$path": "src/ServerScriptService/MainServer.legacy.luau"
+      },
+      "SetupRemotes": {
+        "$path": "src/ServerScriptService/SetupRemotes.legacy.luau"
+      },
+      "ShipServer": {
+        "$path": "src/ServerScriptService/ShipServer.legacy.luau"
+      },
+      "StageManager": {
+        "$path": "src/ServerScriptService/StageManager.legacy.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "HUD": {
+          "$path": "src/StarterPlayerScripts/HUD.local.luau"
+        },
+        "MainClient": {
+          "$path": "src/StarterPlayerScripts/MainClient.local.luau"
+        },
+        "ShipController": {
+          "$path": "src/StarterPlayerScripts/ShipController.local.luau"
+        }
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "GameConfig": {
+        "$path": "src/ReplicatedStorage/GameConfig.luau"
+      },
+      "MathUtils": {
+        "$path": "src/ReplicatedStorage/MathUtils.luau"
+      }
+    }
+  }
+}
